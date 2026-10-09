@@ -24,13 +24,13 @@
 #define TIMER_A0_PERIOD_CONSTANT 15000
 
 /**
- * @brief
+ * @brief Initialize Timer A0 to generate two PWM signals.
  *
- * @param period_constant
+ * @param period_constant the PWM period value.
  *
- * @param duty_cycle_1
+ * @param duty_cycle_1 Duty cycle for P2.6 using CCR[3].
  *
- * @param duty_cycle_2
+ * @param duty_cycle_2 Duty cycle for P2.7 using CCR[4].
  *
  * @return None
  */

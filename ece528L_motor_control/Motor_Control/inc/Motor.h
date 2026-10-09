@@ -67,11 +67,11 @@ void Motor_Backward(uint16_t left_duty_cycle, uint16_t right_duty_cycle);
 void Motor_Left(uint16_t left_duty_cycle, uint16_t right_duty_cycle);
 
 /**
- * @brief
+ * @brief Turn the robot to the left with specified duty cycles.
  *
- * @param left_duty_cycle
+ * @param left_duty_cycle The duty cycle for the left motor.
  *
- * @param right_duty_cycle
+ * @param right_duty_cycle The duty cycle for the right motor.
  *
  * @return None
  */
